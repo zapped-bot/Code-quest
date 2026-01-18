@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Code Quest: Multiverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🕹️ Code Quest: Multiverse</h1>
+
+  <div class="nav">
+    <button onclick="loadRealm('python')">Python</button>
+    <button onclick="loadRealm('javascript')">JavaScript</button>
+    <button onclick="loadRealm('sql')">SQL</button>
+    <button onclick="loadRealm('bash')">Bash</button>
+  </div>
+
+  <div class="container">
+    <div class="panel">
+      <h2 id="story-title">Python Realm</h2>
+      <p id="story-text">Load a realm to begin your quest.</p>
+    </div>
+
+    <div class="panel">
+      <h3>Code Editor</h3>
+      <textarea id="editor"></textarea>
+      <button onclick="runCode()">Run Code</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>Output</h3>
+    <pre id="output"></pre>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

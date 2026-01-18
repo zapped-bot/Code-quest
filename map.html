@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Code Quest Map</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🌍 Code Quest World Map</h1>
+<div class="panel">
+<p id="welcome"></p>
+<ul>
+<li><a href="index.html?realm=python">🐍 Python Realm</a></li>
+<li><a href="index.html?realm=javascript">🌐 JavaScript City</a></li>
+<li><a href="index.html?realm=sql">🗄️ SQL Labyrinth</a></li>
+<li><a href="index.html?realm=bash">🖥️ Terminal Realm</a></li>
+<li><a href="index.html?realm=c">⚙️ C Factory</a></li>
+<li><a href="index.html?realm=ruby">💎 Ruby Empire</a></li>
+<li><a href="index.html?realm=assembly">🤖 Assembly Core</a></li>
+</ul>
+<a href="index.html">Go to Game</a>
+</div>
+<script>
+document.getElementById('welcome').innerText =
+ 'Welcome, ' + (localStorage.getItem('cq_user') || 'Adventurer');
+</script>
+</body>
+</html>

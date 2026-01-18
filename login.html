@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Code Quest Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Code Quest Login</h1>
+<div class="panel">
+<input id="username" placeholder="Choose a username"><br><br>
+<button onclick="login()">Enter Quest</button>
+</div>
+<script>
+function login(){
+  const name = document.getElementById('username').value || 'Player';
+  localStorage.setItem('cq_user', name);
+  window.location.href='map.html';
+}
+</script>
+</body>
+</html>
